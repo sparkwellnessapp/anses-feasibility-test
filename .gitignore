@@ -1,0 +1,25 @@
+# Credentials — NEVER commit
+.env
+
+# Python virtualenvs
+.venv/
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Forensics dumps from test runs (may contain HTML with credentials in form values)
+forensics/
+
+# Playwright local browser cache (large)
+ms-playwright/
+.playwright-cache/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
